@@ -6,7 +6,7 @@
 - MSSV: 2A202603726
 - Lớp: L3/L4
 - Repo bài nộp: https://github.com/huuthinh812/K5-L3L4-Track2-DAY18-NguyenHuuThinh-2A202603726-Data-Pipelines
-- Commit mã nguồn làm mốc nộp (`git rev-parse HEAD`): `8523752878c3b87fef8e0f7eb45c265e3c03cb09`
+- Commit mã nguồn làm mốc nộp (`git rev-parse HEAD`): `f10acdd67b8d872cb0f6dbd0637c7b1548ca85c1`
 - Môi trường: Windows 11 Home Single Language (build 26300), Python 3.14.3 trong `.venv`, pytest 8.4.2
 
 ## 2. Tóm tắt cách làm
@@ -25,7 +25,7 @@ Lab chạy trong một tiến trình với SQLite trong RAM. WAL, replication sl
 
 ### M1 — Delete Visibility
 
-- **Commit** `fc571a804dad5e82f44c0b9b3b234866809e36f6`
+- **Commit** `a12b34ade50b10bac0f85699179d486f1571eb03`
 - **Lệnh đối chiếu** `python lab/tools/test_lab.py lab/tests/autograder -k m1 -v`
 - **Bằng chứng** [Log core](../../lab/results/pytest-core.txt)
 
@@ -33,7 +33,7 @@ Batch cuối kỳ chỉ thấy các dòng còn tồn tại. `LX-DEL-001` đã b�
 
 ### M2 — Transactional Outbox
 
-- **Commit** `ec36900e203a68a83a498f2bbd65aefefde0b86f`
+- **Commit** `965267b3e71663f6f5dac577e6ceb12f7dfca387`
 - **Lệnh đối chiếu** `python lab/tools/test_lab.py lab/tests/autograder -k m2 -v`
 - **Bằng chứng** [Log core](../../lab/results/pytest-core.txt)
 
@@ -43,7 +43,7 @@ Router gửi đến `logix.outbox.event.Shipment`, lấy `aggregateid` làm key 
 
 ### M3 — Crash-and-Replay Proof
 
-- **Commit** `dde8692ca1df3354c7c453d6b2b47506462704d8`
+- **Commit** `4746d517095920506997c51369ac10c438006072`
 - **Lệnh đối chiếu** `python lab/tools/test_lab.py lab/tests/autograder -k m3 -v` và `python lab/tools/test_lab.py lab/tests/test_edge_cases.py -k append_control -v`
 - **Bằng chứng** [Log core](../../lab/results/pytest-core.txt), [log edge](../../lab/results/pytest-edge.txt)
 
@@ -68,7 +68,7 @@ python -c "import sys; from pprint import pprint; sys.path.insert(0, 'lab/src');
 
 ### M4 — Replication Slot Hygiene
 
-- **Commit** `0a7e2bb4e3c8bd6966ff4feee50f36a477c52e4d`
+- **Commit** `48746ef341eb3e9bf26688d60472c97ff1f61913`
 - **Lệnh đối chiếu** `python lab/tools/test_lab.py lab/tests/autograder -k m4 -v`
 - **Bằng chứng** [Log core](../../lab/results/pytest-core.txt)
 
@@ -76,7 +76,7 @@ Khi connector tạm dừng, 12 lượt ghi vào bảng ngoài publication vẫn 
 
 ### M5 — Schema Evolution BACKWARD
 
-- **Commit** `8523752878c3b87fef8e0f7eb45c265e3c03cb09`
+- **Commit** `f10acdd67b8d872cb0f6dbd0637c7b1548ca85c1`
 - **Lệnh đối chiếu** `python lab/tools/test_lab.py lab/tests/autograder -k m5 -v`
 - **Bằng chứng** [Log core](../../lab/results/pytest-core.txt)
 
